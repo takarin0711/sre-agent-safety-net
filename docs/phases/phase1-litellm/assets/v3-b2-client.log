@@ -1,0 +1,27 @@
+10:11:02.485 # b2 kind=burst_fail cooldown_time=20
+10:11:02.486 ### trip: 同時 3 件
+10:11:06.032 trip#1 sent=10:11:02.486678 status=200 model_id=fallback elapsed=3.55s
+10:11:06.032 trip#2 sent=10:11:02.486840 status=200 model_id=fallback elapsed=3.55s
+10:11:06.032 trip#3 sent=10:11:02.486941 status=200 model_id=fallback elapsed=3.55s
+10:11:14.038 ### in-cooldown: 同時 10 件
+10:11:14.145 in-cooldown#3 sent=10:11:14.040746 status=200 model_id=fallback elapsed=0.10s
+10:11:14.147 in-cooldown#7 sent=10:11:14.042262 status=200 model_id=fallback elapsed=0.10s
+10:11:14.147 in-cooldown#1 sent=10:11:14.039890 status=200 model_id=fallback elapsed=0.11s
+10:11:14.152 in-cooldown#10 sent=10:11:14.043027 status=200 model_id=fallback elapsed=0.11s
+10:11:14.152 in-cooldown#4 sent=10:11:14.040949 status=200 model_id=fallback elapsed=0.11s
+10:11:14.153 in-cooldown#2 sent=10:11:14.040495 status=200 model_id=fallback elapsed=0.11s
+10:11:14.153 in-cooldown#6 sent=10:11:14.041420 status=200 model_id=fallback elapsed=0.11s
+10:11:14.153 in-cooldown#8 sent=10:11:14.042478 status=200 model_id=fallback elapsed=0.11s
+10:11:14.185 in-cooldown#5 sent=10:11:14.041236 status=200 model_id=fallback elapsed=0.14s
+10:11:14.187 in-cooldown#9 sent=10:11:14.042690 status=200 model_id=fallback elapsed=0.15s
+10:11:28.038 ### after-cooldown: 同時 10 件
+10:11:31.183 after-cooldown#1 sent=10:11:28.039138 status=200 model_id=fallback elapsed=3.14s
+10:11:31.185 after-cooldown#9 sent=10:11:28.041054 status=200 model_id=fallback elapsed=3.14s
+10:11:31.185 after-cooldown#3 sent=10:11:28.039639 status=200 model_id=fallback elapsed=3.15s
+10:11:31.185 after-cooldown#6 sent=10:11:28.040322 status=200 model_id=fallback elapsed=3.15s
+10:11:31.185 after-cooldown#5 sent=10:11:28.040039 status=200 model_id=fallback elapsed=3.15s
+10:11:31.185 after-cooldown#4 sent=10:11:28.039871 status=200 model_id=fallback elapsed=3.15s
+10:11:31.186 after-cooldown#8 sent=10:11:28.040764 status=200 model_id=fallback elapsed=3.15s
+10:11:31.185 after-cooldown#2 sent=10:11:28.039447 status=200 model_id=fallback elapsed=3.15s
+10:11:31.189 after-cooldown#7 sent=10:11:28.040575 status=200 model_id=fallback elapsed=3.15s
+10:11:31.189 after-cooldown#10 sent=10:11:28.041289 status=200 model_id=fallback elapsed=3.15s

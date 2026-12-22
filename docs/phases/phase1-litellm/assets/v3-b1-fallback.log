@@ -1,0 +1,48 @@
+fault-injector listening on :8080 (FAULT_MODE=success, FAULT_DELAY_SECONDS=3.0, FAULT_FIXTURE=-)
+172.23.0.4 - - [22/Dec/2026 10:09:51] "GET /v1/models HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:09:55] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:09:55] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:09:55] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:09:55] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:09:55] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:09:55] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:03] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:03] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:03] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:03] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:03] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:03] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:03] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:03] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:03] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:03] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:03] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:03] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:03] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:03] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:03] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:03] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:03] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:03] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:03] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:03] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:20] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:20] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:20] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:20] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:20] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:20] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:20] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:20] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:20] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:20] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:20] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:20] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:20] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:20] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:20] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:20] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:20] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:20] fault_mode=success path=/v1/chat/completions
+172.23.0.4 - - [22/Dec/2026 10:10:20] "POST /v1/chat/completions HTTP/1.1" 200 -
+172.23.0.4 - - [22/Dec/2026 10:10:20] "POST /v1/chat/completions HTTP/1.1" 200 -

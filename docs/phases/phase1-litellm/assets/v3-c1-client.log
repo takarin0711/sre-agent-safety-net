@@ -1,0 +1,27 @@
+10:09:55.269 # c1 kind=burst_recover cooldown_time=20
+10:09:55.781 trip sent=10:09:55.269701 status=200 model_id=fallback elapsed=0.51s
+10:09:55.833 trip sent=10:09:55.781694 status=200 model_id=fallback elapsed=0.05s
+10:09:55.885 trip sent=10:09:55.833645 status=200 model_id=fallback elapsed=0.05s
+10:09:55.885 ### primary を復旧させる（コンテナを差し替える）
+10:10:03.889 ### in-cooldown: 同時 10 件
+10:10:03.940 in-cooldown#3 sent=10:10:03.891640 status=200 model_id=fallback elapsed=0.05s
+10:10:03.965 in-cooldown#4 sent=10:10:03.891769 status=200 model_id=fallback elapsed=0.07s
+10:10:03.969 in-cooldown#7 sent=10:10:03.892365 status=200 model_id=fallback elapsed=0.08s
+10:10:03.970 in-cooldown#5 sent=10:10:03.891935 status=200 model_id=fallback elapsed=0.08s
+10:10:03.971 in-cooldown#2 sent=10:10:03.891472 status=200 model_id=fallback elapsed=0.08s
+10:10:03.971 in-cooldown#1 sent=10:10:03.891051 status=200 model_id=fallback elapsed=0.08s
+10:10:03.972 in-cooldown#9 sent=10:10:03.892922 status=200 model_id=fallback elapsed=0.08s
+10:10:03.973 in-cooldown#10 sent=10:10:03.893301 status=200 model_id=fallback elapsed=0.08s
+10:10:03.976 in-cooldown#6 sent=10:10:03.892092 status=200 model_id=fallback elapsed=0.08s
+10:10:04.008 in-cooldown#8 sent=10:10:03.892715 status=200 model_id=fallback elapsed=0.12s
+10:10:17.886 ### after-cooldown: 同時 10 件
+10:10:17.951 after-cooldown#5 sent=10:10:17.888341 status=200 model_id=primary elapsed=0.06s
+10:10:17.954 after-cooldown#1 sent=10:10:17.887588 status=200 model_id=primary elapsed=0.07s
+10:10:17.954 after-cooldown#3 sent=10:10:17.888054 status=200 model_id=primary elapsed=0.07s
+10:10:17.955 after-cooldown#2 sent=10:10:17.887836 status=200 model_id=primary elapsed=0.07s
+10:10:17.957 after-cooldown#10 sent=10:10:17.889259 status=200 model_id=primary elapsed=0.07s
+10:10:17.957 after-cooldown#6 sent=10:10:17.888493 status=200 model_id=primary elapsed=0.07s
+10:10:17.958 after-cooldown#8 sent=10:10:17.888831 status=200 model_id=primary elapsed=0.07s
+10:10:17.959 after-cooldown#9 sent=10:10:17.889071 status=200 model_id=primary elapsed=0.07s
+10:10:17.989 after-cooldown#4 sent=10:10:17.888173 status=200 model_id=primary elapsed=0.10s
+10:10:17.995 after-cooldown#7 sent=10:10:17.888686 status=200 model_id=primary elapsed=0.11s

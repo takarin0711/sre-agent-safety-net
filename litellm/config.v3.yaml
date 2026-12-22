@@ -1,0 +1,31 @@
+# Phase 1 追補 V3: cooldown 明けの挙動（Half-Open 相当が在るか）。
+#
+# primary と fallback を別々の障害注入サーバに向ける。primary だけを途中で復旧させるため
+# （注入サーバは変更禁止なので、コンテナを差し替えて FAULT_MODE を切り替える）。
+
+model_list:
+  - model_name: sre-agent-model
+    litellm_params:
+      model: openai/fault-injector
+      api_base: http://primary-injector:8080/v1
+      api_key: dummy-key-not-used
+    model_info:
+      id: primary
+
+  - model_name: sre-agent-model-fallback
+    litellm_params:
+      model: openai/fault-injector
+      api_base: http://fallback-injector:8080/v1
+      api_key: dummy-key-not-used
+    model_info:
+      id: fallback
+
+router_settings:
+  fallbacks: [{ "sre-agent-model": ["sre-agent-model-fallback"] }]
+  num_retries: 0
+  timeout: 10
+  allowed_fails: 2
+  cooldown_time: 20   # timeout と必ず違う値にする
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY

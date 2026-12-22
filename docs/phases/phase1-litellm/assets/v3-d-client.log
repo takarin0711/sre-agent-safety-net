@@ -1,0 +1,33 @@
+10:09:59.235 # d kind=poll_recover cooldown_time=20
+10:09:59.725 trip sent=10:09:59.235966 status=200 model_id=fallback elapsed=0.49s
+10:09:59.776 trip sent=10:09:59.725142 status=200 model_id=fallback elapsed=0.05s
+10:09:59.828 trip sent=10:09:59.776673 status=200 model_id=fallback elapsed=0.05s
+10:09:59.828 ### primary を復旧させる（コンテナを差し替える）
+10:10:02.213 poll sent=10:10:02.188288 status=200 model_id=fallback elapsed=0.02s
+10:10:03.254 poll sent=10:10:03.215900 status=200 model_id=fallback elapsed=0.04s
+10:10:04.279 poll sent=10:10:04.264310 status=200 model_id=fallback elapsed=0.01s
+10:10:05.301 poll sent=10:10:05.281684 status=200 model_id=fallback elapsed=0.02s
+10:10:06.319 poll sent=10:10:06.305631 status=200 model_id=fallback elapsed=0.01s
+10:10:07.346 poll sent=10:10:07.323741 status=200 model_id=fallback elapsed=0.02s
+10:10:08.370 poll sent=10:10:08.349342 status=200 model_id=fallback elapsed=0.02s
+10:10:09.396 poll sent=10:10:09.375279 status=200 model_id=fallback elapsed=0.02s
+10:10:10.417 poll sent=10:10:10.397170 status=200 model_id=fallback elapsed=0.02s
+10:10:11.432 poll sent=10:10:11.417913 status=200 model_id=fallback elapsed=0.01s
+10:10:12.459 poll sent=10:10:12.437053 status=200 model_id=fallback elapsed=0.02s
+10:10:13.474 poll sent=10:10:13.464768 status=200 model_id=fallback elapsed=0.01s
+10:10:14.499 poll sent=10:10:14.480137 status=200 model_id=fallback elapsed=0.02s
+10:10:15.523 poll sent=10:10:15.502083 status=200 model_id=fallback elapsed=0.02s
+10:10:16.547 poll sent=10:10:16.527549 status=200 model_id=fallback elapsed=0.02s
+10:10:17.573 poll sent=10:10:17.552405 status=200 model_id=fallback elapsed=0.02s
+10:10:18.600 poll sent=10:10:18.579180 status=200 model_id=fallback elapsed=0.02s
+10:10:19.612 poll sent=10:10:19.605399 status=200 model_id=fallback elapsed=0.01s
+10:10:20.630 poll sent=10:10:20.613609 status=200 model_id=primary elapsed=0.02s
+10:10:21.654 poll sent=10:10:21.633943 status=200 model_id=primary elapsed=0.02s
+10:10:22.669 poll sent=10:10:22.659512 status=200 model_id=primary elapsed=0.01s
+10:10:23.691 poll sent=10:10:23.675162 status=200 model_id=primary elapsed=0.02s
+10:10:24.704 poll sent=10:10:24.693738 status=200 model_id=primary elapsed=0.01s
+10:10:25.711 poll sent=10:10:25.705915 status=200 model_id=primary elapsed=0.01s
+10:10:26.725 poll sent=10:10:26.715264 status=200 model_id=primary elapsed=0.01s
+10:10:27.738 poll sent=10:10:27.730140 status=200 model_id=primary elapsed=0.01s
+10:10:28.760 poll sent=10:10:28.743434 status=200 model_id=primary elapsed=0.02s
+10:10:29.772 poll sent=10:10:29.764604 status=200 model_id=primary elapsed=0.01s
