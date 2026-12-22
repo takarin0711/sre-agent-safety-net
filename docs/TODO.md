@@ -857,7 +857,7 @@ Z-05 の再実行（`config.fault_all.yaml`）を**同じ条件で 2 回連続**
 
 - [x] `agents/k8s.py` で再送を止める（[D-033](decisions.md)）
 - [x] 偽サーバーで送信回数と分類を検査する（`tests/test_k8s_client_retry.py`。修正前は `DELETE` と `GET` で失敗する）
-- [x] Notion のルーター実装仕様書に対策を書く
+- [x] Notion へ反映する（ルーター実装仕様書・実行層 RBAC 設計・判定マトリクス・PoC 検証メモ）
 - [ ] kind 上で、応答だけを落とした `DELETE` が `unknown` になることを確かめる（未実施）
 
 ---
