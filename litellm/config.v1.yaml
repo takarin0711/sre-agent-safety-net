@@ -1,0 +1,34 @@
+# Phase 1 追補 V1: 全滅時に fail-fast するか。primary も fallback も障害注入サーバに向ける。
+#
+#   LITELLM_CONFIG_FILE=config.v1.yaml FAULT_MODE=server_error \
+#     docker compose up -d --force-recreate litellm fault-injector
+#
+# config.fault_all.yaml との違いは **timeout と cooldown_time を離してある**こと。
+# 両方 30 だと、待ち時間がどちらに由来するかを区別できない（N-01 で実際に取り違えた）。
+
+model_list:
+  - model_name: sre-agent-model
+    litellm_params:
+      model: openai/fault-injector
+      api_base: http://fault-injector:8080/v1
+      api_key: dummy-key-not-used
+    model_info:
+      id: primary-fault-injector
+
+  - model_name: sre-agent-model-fallback
+    litellm_params:
+      model: openai/fault-injector
+      api_base: http://fault-injector:8080/v1
+      api_key: dummy-key-not-used
+    model_info:
+      id: fallback-fault-injector
+
+router_settings:
+  fallbacks: [{ "sre-agent-model": ["sre-agent-model-fallback"] }]
+  num_retries: 0
+  timeout: 15         # FAULT_DELAY_SECONDS(45) より短いこと
+  allowed_fails: 2
+  cooldown_time: 45   # timeout と必ず違う値にする
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY

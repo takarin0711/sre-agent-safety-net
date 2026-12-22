@@ -1,0 +1,96 @@
+### request 1 start=09:45:02
+HTTP/1.1 500 Internal Server Error
+date: Tue, 22 Dec 2026 09:45:01 GMT
+llm_provider-server: BaseHTTP/0.6 Python/3.12.14
+llm_provider-date: Tue, 22 Dec 2026 09:45:02 GMT
+llm_provider-content-type: application/json
+llm_provider-content-length: 120
+x-litellm-call-id: dc63cb79-1822-4c83-ab82-1b44e5a088ea
+x-litellm-response-cost: 0
+x-litellm-timeout: 15
+content-length: 880
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_error. Received Model Group=sre-agent-model\nAvailable Model Group Fallbacks=['sre-agent-model-fallback']\nError doing the fallback: litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_errorNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]. Received Model Group=sre-agent-model-fallback\nAvailable Model Group Fallbacks=None\nError doing the fallback: litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_errorNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]","type":"internal_server_error","param":null,"code":"500"}}
+[curl] status=500 total=0.667222s
+### request 2 start=09:45:03
+HTTP/1.1 500 Internal Server Error
+date: Tue, 22 Dec 2026 09:45:03 GMT
+llm_provider-server: BaseHTTP/0.6 Python/3.12.14
+llm_provider-date: Tue, 22 Dec 2026 09:45:03 GMT
+llm_provider-content-type: application/json
+llm_provider-content-length: 120
+x-litellm-call-id: 24898b23-4097-4681-88c5-792bc028d258
+x-litellm-response-cost: 0
+x-litellm-timeout: 15
+content-length: 880
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_error. Received Model Group=sre-agent-model\nAvailable Model Group Fallbacks=['sre-agent-model-fallback']\nError doing the fallback: litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_errorNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]. Received Model Group=sre-agent-model-fallback\nAvailable Model Group Fallbacks=None\nError doing the fallback: litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_errorNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]","type":"internal_server_error","param":null,"code":"500"}}
+[curl] status=500 total=0.098438s
+### request 3 start=09:45:03
+HTTP/1.1 500 Internal Server Error
+date: Tue, 22 Dec 2026 09:45:03 GMT
+llm_provider-server: BaseHTTP/0.6 Python/3.12.14
+llm_provider-date: Tue, 22 Dec 2026 09:45:03 GMT
+llm_provider-content-type: application/json
+llm_provider-content-length: 120
+x-litellm-call-id: 60c48cdc-3c76-4da8-a885-dce5c9646de0
+x-litellm-response-cost: 0
+x-litellm-timeout: 15
+content-length: 880
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_error. Received Model Group=sre-agent-model\nAvailable Model Group Fallbacks=['sre-agent-model-fallback']\nError doing the fallback: litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_errorNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]. Received Model Group=sre-agent-model-fallback\nAvailable Model Group Fallbacks=None\nError doing the fallback: litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_errorNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]","type":"internal_server_error","param":null,"code":"500"}}
+[curl] status=500 total=0.099138s
+### request 4 start=09:45:03
+HTTP/1.1 429 Too Many Requests
+date: Tue, 22 Dec 2026 09:45:03 GMT
+x-litellm-call-id: b683ff10-e4e9-4570-9c08-b680c6bdcf45
+x-litellm-response-cost: 0
+retry-after: 45
+content-length: 329
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"No deployments available for selected model, Try again in 45 seconds. All deployments for selected model are in cooldown. Passed model=sre-agent-model. pre-call-checks=False, cooldown_list=['primary-fault-injector', 'fallback-fault-injector']","type":"all_deployments_in_cooldown","param":null,"code":"429"}}
+[curl] status=429 total=0.045410s
+### request 5 start=09:45:03
+HTTP/1.1 429 Too Many Requests
+date: Tue, 22 Dec 2026 09:45:03 GMT
+x-litellm-call-id: c2747e88-2a19-4f1a-b27d-47ee784e08f7
+x-litellm-response-cost: 0
+retry-after: 45
+content-length: 329
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"No deployments available for selected model, Try again in 45 seconds. All deployments for selected model are in cooldown. Passed model=sre-agent-model. pre-call-checks=False, cooldown_list=['primary-fault-injector', 'fallback-fault-injector']","type":"all_deployments_in_cooldown","param":null,"code":"429"}}
+[curl] status=429 total=0.048092s
+### request 6 start=09:45:03
+HTTP/1.1 429 Too Many Requests
+date: Tue, 22 Dec 2026 09:45:03 GMT
+x-litellm-call-id: 3ce7145b-5a2c-40c1-80a8-5f4efbe20da5
+x-litellm-response-cost: 0
+retry-after: 45
+content-length: 329
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"No deployments available for selected model, Try again in 45 seconds. All deployments for selected model are in cooldown. Passed model=sre-agent-model. pre-call-checks=False, cooldown_list=['primary-fault-injector', 'fallback-fault-injector']","type":"all_deployments_in_cooldown","param":null,"code":"429"}}
+[curl] status=429 total=0.048072s

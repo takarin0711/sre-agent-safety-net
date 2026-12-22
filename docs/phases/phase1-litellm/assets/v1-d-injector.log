@@ -1,0 +1,141 @@
+fault-injector listening on :8080 (FAULT_MODE=timeout, FAULT_DELAY_SECONDS=45.0, FAULT_FIXTURE=-)
+172.23.0.3 - - [22/Dec/2026 09:46:34] fault_mode=timeout path=/v1/chat/completions
+172.23.0.3 - - [22/Dec/2026 09:46:49] fault_mode=timeout path=/v1/chat/completions
+172.23.0.3 - - [22/Dec/2026 09:47:04] fault_mode=timeout path=/v1/chat/completions
+172.23.0.3 - - [22/Dec/2026 09:47:19] "POST /v1/chat/completions HTTP/1.1" 504 -
+----------------------------------------
+Exception occurred during processing of request from ('172.23.0.3', 60676)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/local/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/local/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/usr/local/lib/python3.12/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/usr/local/lib/python3.12/http/server.py", line 428, in handle_one_request
+    method()
+  File "/app/fault_injector.py", line 133, in do_POST
+    self._respond(504, _error_body("simulated upstream timeout", "timeout_error"))
+  File "/app/fault_injector.py", line 117, in _respond
+    self.wfile.write(body)
+  File "/usr/local/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+172.23.0.3 - - [22/Dec/2026 09:47:19] fault_mode=timeout path=/v1/chat/completions
+172.23.0.3 - - [22/Dec/2026 09:47:34] "POST /v1/chat/completions HTTP/1.1" 504 -
+----------------------------------------
+Exception occurred during processing of request from ('172.23.0.3', 53578)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/local/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/local/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/usr/local/lib/python3.12/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/usr/local/lib/python3.12/http/server.py", line 428, in handle_one_request
+    method()
+  File "/app/fault_injector.py", line 133, in do_POST
+    self._respond(504, _error_body("simulated upstream timeout", "timeout_error"))
+  File "/app/fault_injector.py", line 117, in _respond
+    self.wfile.write(body)
+  File "/usr/local/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+172.23.0.3 - - [22/Dec/2026 09:47:35] fault_mode=timeout path=/v1/chat/completions
+172.23.0.3 - - [22/Dec/2026 09:47:49] "POST /v1/chat/completions HTTP/1.1" 504 -
+----------------------------------------
+Exception occurred during processing of request from ('172.23.0.3', 57622)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/local/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/local/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/usr/local/lib/python3.12/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/usr/local/lib/python3.12/http/server.py", line 428, in handle_one_request
+    method()
+  File "/app/fault_injector.py", line 133, in do_POST
+    self._respond(504, _error_body("simulated upstream timeout", "timeout_error"))
+  File "/app/fault_injector.py", line 117, in _respond
+    self.wfile.write(body)
+  File "/usr/local/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+172.23.0.3 - - [22/Dec/2026 09:47:50] fault_mode=timeout path=/v1/chat/completions
+172.23.0.3 - - [22/Dec/2026 09:48:04] "POST /v1/chat/completions HTTP/1.1" 504 -
+----------------------------------------
+Exception occurred during processing of request from ('172.23.0.3', 42426)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/local/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/local/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/usr/local/lib/python3.12/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/usr/local/lib/python3.12/http/server.py", line 428, in handle_one_request
+    method()
+  File "/app/fault_injector.py", line 133, in do_POST
+    self._respond(504, _error_body("simulated upstream timeout", "timeout_error"))
+  File "/app/fault_injector.py", line 117, in _respond
+    self.wfile.write(body)
+  File "/usr/local/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+172.23.0.3 - - [22/Dec/2026 09:48:05] fault_mode=timeout path=/v1/chat/completions
+172.23.0.3 - - [22/Dec/2026 09:48:20] "POST /v1/chat/completions HTTP/1.1" 504 -
+----------------------------------------
+Exception occurred during processing of request from ('172.23.0.3', 45894)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/local/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/local/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/usr/local/lib/python3.12/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/usr/local/lib/python3.12/http/server.py", line 428, in handle_one_request
+    method()
+  File "/app/fault_injector.py", line 133, in do_POST
+    self._respond(504, _error_body("simulated upstream timeout", "timeout_error"))
+  File "/app/fault_injector.py", line 117, in _respond
+    self.wfile.write(body)
+  File "/usr/local/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+172.23.0.3 - - [22/Dec/2026 09:48:20] fault_mode=timeout path=/v1/chat/completions
+172.23.0.3 - - [22/Dec/2026 09:48:35] "POST /v1/chat/completions HTTP/1.1" 504 -
+----------------------------------------
+Exception occurred during processing of request from ('172.23.0.3', 47918)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/local/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/local/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/usr/local/lib/python3.12/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/usr/local/lib/python3.12/http/server.py", line 428, in handle_one_request
+    method()
+  File "/app/fault_injector.py", line 133, in do_POST
+    self._respond(504, _error_body("simulated upstream timeout", "timeout_error"))
+  File "/app/fault_injector.py", line 117, in _respond
+    self.wfile.write(body)
+  File "/usr/local/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------

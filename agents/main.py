@@ -272,7 +272,10 @@ def main() -> int:
     if args.no_slack:
         escalation.set_enabled(False)
 
-    client = OpenAI(base_url=base_url, api_key=api_key)
+    # SDK の自動再試行（既定 2 回）を止める。再試行は第1層の関心事であり、ここで重ねると
+    # 全デプロイ cooldown 中に第1層が即座に返す 429 を SDK が Retry-After のぶん待ってしまい、
+    # 人間への通知がその時間だけ遅れる（docs/phases/phase1-litellm/addendum-v1.md）。
+    client = OpenAI(base_url=base_url, api_key=api_key, max_retries=0)
 
     codes: list[int] = []
     for attempt in range(1, args.repeat + 1):

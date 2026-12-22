@@ -1,0 +1,56 @@
+### request 1 start=09:46:34
+HTTP/1.1 408 Request Timeout
+date: Tue, 22 Dec 2026 09:46:33 GMT
+x-litellm-call-id: f5e26ba0-131a-4d6d-a2e4-e71580c57b83
+x-litellm-response-cost: 0
+x-litellm-timeout: 15
+content-length: 1150
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=15.0, time taken=15.2 seconds\n\nDeployment Info: request_timeout: None\ntimeout: None. Received Model Group=sre-agent-model\nAvailable Model Group Fallbacks=['sre-agent-model-fallback']\nError doing the fallback: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=15.0, time taken=15.0 seconds\n\nDeployment Info: request_timeout: None\ntimeout: NoneNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]. Received Model Group=sre-agent-model-fallback\nAvailable Model Group Fallbacks=None\nError doing the fallback: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=15.0, time taken=15.0 seconds\n\nDeployment Info: request_timeout: None\ntimeout: NoneNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]","type":"invalid_request_error","param":null,"code":"408"}}
+[curl] status=408 total=30.748112s
+### request 2 start=09:47:04
+HTTP/1.1 408 Request Timeout
+date: Tue, 22 Dec 2026 09:47:04 GMT
+x-litellm-call-id: d0836e40-e1b1-4d19-8e80-f3a8c1d4df09
+x-litellm-response-cost: 0
+x-litellm-timeout: 15
+content-length: 1150
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=15.0, time taken=15.0 seconds\n\nDeployment Info: request_timeout: None\ntimeout: None. Received Model Group=sre-agent-model\nAvailable Model Group Fallbacks=['sre-agent-model-fallback']\nError doing the fallback: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=15.0, time taken=15.0 seconds\n\nDeployment Info: request_timeout: None\ntimeout: NoneNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]. Received Model Group=sre-agent-model-fallback\nAvailable Model Group Fallbacks=None\nError doing the fallback: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=15.0, time taken=15.0 seconds\n\nDeployment Info: request_timeout: None\ntimeout: NoneNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]","type":"invalid_request_error","param":null,"code":"408"}}
+[curl] status=408 total=30.127407s
+### request 3 start=09:47:34
+HTTP/1.1 408 Request Timeout
+date: Tue, 22 Dec 2026 09:47:33 GMT
+x-litellm-call-id: 9865e857-c021-4dbb-a83c-3736d28c51e6
+x-litellm-response-cost: 0
+x-litellm-timeout: 15
+content-length: 1152
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=15.0, time taken=15.0 seconds\n\nDeployment Info: request_timeout: None\ntimeout: None. Received Model Group=sre-agent-model\nAvailable Model Group Fallbacks=['sre-agent-model-fallback']\nError doing the fallback: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=15.0, time taken=15.01 seconds\n\nDeployment Info: request_timeout: None\ntimeout: NoneNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]. Received Model Group=sre-agent-model-fallback\nAvailable Model Group Fallbacks=None\nError doing the fallback: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=15.0, time taken=15.01 seconds\n\nDeployment Info: request_timeout: None\ntimeout: NoneNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]","type":"invalid_request_error","param":null,"code":"408"}}
+[curl] status=408 total=30.152944s
+### request 4 start=09:48:05
+HTTP/1.1 408 Request Timeout
+date: Tue, 22 Dec 2026 09:48:04 GMT
+x-litellm-call-id: 79221f99-25e8-44ec-8d7a-87e31e8e4048
+x-litellm-response-cost: 0
+x-litellm-timeout: 15
+content-length: 1153
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=15.0, time taken=15.01 seconds\n\nDeployment Info: request_timeout: None\ntimeout: None. Received Model Group=sre-agent-model\nAvailable Model Group Fallbacks=['sre-agent-model-fallback']\nError doing the fallback: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=15.0, time taken=15.01 seconds\n\nDeployment Info: request_timeout: None\ntimeout: NoneNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]. Received Model Group=sre-agent-model-fallback\nAvailable Model Group Fallbacks=None\nError doing the fallback: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=15.0, time taken=15.01 seconds\n\nDeployment Info: request_timeout: None\ntimeout: NoneNo fallback model group found for lookup_groups=sre-agent-model-fallback. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback']}]","type":"invalid_request_error","param":null,"code":"408"}}
+[curl] status=408 total=30.165669s
