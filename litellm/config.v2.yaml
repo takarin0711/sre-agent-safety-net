@@ -1,0 +1,40 @@
+# Phase 1 追補 V2: num_retries は fallback 先のデプロイでも効くか。3 デプロイとも障害注入サーバに向ける。
+#
+# 注入サーバは path をログに出すので、api_base の path でどのデプロイ宛ての POST かを見分ける。
+# num_retries / timeout / disable_cooldowns はシナリオごとに差し替える（addendum-v2.md の条件表）。
+
+model_list:
+  - model_name: sre-agent-model
+    litellm_params:
+      model: openai/fault-injector
+      api_base: http://fault-injector:8080/primary/v1
+      api_key: dummy-key-not-used
+    model_info:
+      id: primary
+
+  - model_name: sre-agent-model-fallback1
+    litellm_params:
+      model: openai/fault-injector
+      api_base: http://fault-injector:8080/fallback1/v1
+      api_key: dummy-key-not-used
+    model_info:
+      id: fallback1
+
+  - model_name: sre-agent-model-fallback2
+    litellm_params:
+      model: openai/fault-injector
+      api_base: http://fault-injector:8080/fallback2/v1
+      api_key: dummy-key-not-used
+    model_info:
+      id: fallback2
+
+router_settings:
+  fallbacks: [{ "sre-agent-model": ["sre-agent-model-fallback1", "sre-agent-model-fallback2"] }]
+  num_retries: 2
+  timeout: 10              # FAULT_DELAY_SECONDS より短いこと
+  allowed_fails: 2
+  cooldown_time: 45        # timeout と必ず違う値にする
+  disable_cooldowns: true  # 1 リクエスト内の再試行で cooldown が発動すると POST 件数が濁るため
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY

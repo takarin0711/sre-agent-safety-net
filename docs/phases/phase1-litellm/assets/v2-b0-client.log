@@ -1,0 +1,25 @@
+# b0 mode=timeout
+router_settings:
+  fallbacks: [{ "sre-agent-model": ["sre-agent-model-fallback1", "sre-agent-model-fallback2"] }]
+  num_retries: 0
+  timeout: 10
+  allowed_fails: 2
+  cooldown_time: 45        # timeout と必ず違う値にする
+  disable_cooldowns: true
+
+general_settings:
+### request 1 start=10:02:47Z
+HTTP/1.1 408 Request Timeout
+date: Tue, 22 Dec 2026 10:02:47 GMT
+x-litellm-call-id: 88522653-c90a-429b-9a41-5d487ff7985a
+x-litellm-response-cost: 0
+x-litellm-key-spend: 0.0
+x-litellm-timeout: 10
+content-length: 1246
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=10.0, time taken=10.16 seconds\n\nDeployment Info: request_timeout: None\ntimeout: None. Received Model Group=sre-agent-model\nAvailable Model Group Fallbacks=['sre-agent-model-fallback1', 'sre-agent-model-fallback2']\nError doing the fallback: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=10.0, time taken=10.01 seconds\n\nDeployment Info: request_timeout: None\ntimeout: NoneNo fallback model group found for lookup_groups=sre-agent-model-fallback2. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback1', 'sre-agent-model-fallback2']}]. Received Model Group=sre-agent-model-fallback2\nAvailable Model Group Fallbacks=None\nError doing the fallback: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=10.0, time taken=10.01 seconds\n\nDeployment Info: request_timeout: None\ntimeout: NoneNo fallback model group found for lookup_groups=sre-agent-model-fallback2. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback1', 'sre-agent-model-fallback2']}]","type":"invalid_request_error","param":null,"code":"408"}}
+[curl] status=408 total=30.689996s

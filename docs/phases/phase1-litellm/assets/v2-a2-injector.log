@@ -1,0 +1,40 @@
+fault-injector listening on :8080 (FAULT_MODE=server_error, FAULT_DELAY_SECONDS=45.0, FAULT_FIXTURE=-)
+172.22.0.3 - - [22/Dec/2026 09:58:16] "GET /fallback1/v1/models HTTP/1.1" 200 -
+172.22.0.3 - - [22/Dec/2026 09:58:16] "GET /primary/v1/models HTTP/1.1" 200 -
+172.22.0.3 - - [22/Dec/2026 09:58:16] "GET /fallback2/v1/models HTTP/1.1" 200 -
+172.22.0.3 - - [22/Dec/2026 09:58:18] fault_mode=server_error path=/primary/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:18] "POST /primary/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:19] fault_mode=server_error path=/primary/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:19] "POST /primary/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:20] fault_mode=server_error path=/primary/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:20] "POST /primary/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:23] fault_mode=server_error path=/fallback1/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:23] "POST /fallback1/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:24] fault_mode=server_error path=/fallback1/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:24] "POST /fallback1/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:25] fault_mode=server_error path=/fallback1/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:25] "POST /fallback1/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:27] fault_mode=server_error path=/fallback2/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:27] "POST /fallback2/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:28] fault_mode=server_error path=/fallback2/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:28] "POST /fallback2/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:29] fault_mode=server_error path=/fallback2/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:29] "POST /fallback2/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:32] fault_mode=server_error path=/primary/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:32] "POST /primary/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:33] fault_mode=server_error path=/primary/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:33] "POST /primary/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:34] fault_mode=server_error path=/primary/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:34] "POST /primary/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:36] fault_mode=server_error path=/fallback1/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:36] "POST /fallback1/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:37] fault_mode=server_error path=/fallback1/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:37] "POST /fallback1/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:39] fault_mode=server_error path=/fallback1/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:39] "POST /fallback1/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:41] fault_mode=server_error path=/fallback2/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:41] "POST /fallback2/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:42] fault_mode=server_error path=/fallback2/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:42] "POST /fallback2/v1/chat/completions HTTP/1.1" 500 -
+172.22.0.3 - - [22/Dec/2026 09:58:44] fault_mode=server_error path=/fallback2/v1/chat/completions
+172.22.0.3 - - [22/Dec/2026 09:58:44] "POST /fallback2/v1/chat/completions HTTP/1.1" 500 -

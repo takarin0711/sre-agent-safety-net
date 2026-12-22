@@ -1,0 +1,67 @@
+# c mode=server_error
+router_settings:
+  fallbacks: [{ "sre-agent-model": ["sre-agent-model-fallback1", "sre-agent-model-fallback2"] }]
+  num_retries: 2
+  timeout: 10
+  allowed_fails: 2
+  cooldown_time: 45        # timeout と必ず違う値にする
+  disable_cooldowns: false
+
+general_settings:
+### request 1 start=09:58:54Z
+HTTP/1.1 500 Internal Server Error
+date: Tue, 22 Dec 2026 09:58:54 GMT
+llm_provider-server: BaseHTTP/0.6 Python/3.12.14
+llm_provider-date: Tue, 22 Dec 2026 09:58:57 GMT
+llm_provider-content-type: application/json
+llm_provider-content-length: 120
+x-litellm-call-id: 96be2165-6d50-4542-8d8e-47573e9106e9
+x-litellm-response-cost: 0
+x-litellm-key-spend: 0.0
+x-litellm-timeout: 10
+content-length: 1071
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_error. Received Model Group=sre-agent-model\nAvailable Model Group Fallbacks=['sre-agent-model-fallback1', 'sre-agent-model-fallback2']\nError doing the fallback: litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_errorNo fallback model group found for lookup_groups=sre-agent-model-fallback2. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback1', 'sre-agent-model-fallback2']}]. Received Model Group=sre-agent-model-fallback2\nAvailable Model Group Fallbacks=None\nError doing the fallback: litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_errorNo fallback model group found for lookup_groups=sre-agent-model-fallback2. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback1', 'sre-agent-model-fallback2']}] LiteLLM Retried: 2 times, LiteLLM Max Retries: 2 LiteLLM Retried: 2 times, LiteLLM Max Retries: 2","type":"internal_server_error","param":null,"code":"500"}}
+[curl] status=500 total=14.342407s
+### request 2 start=09:59:08Z
+HTTP/1.1 500 Internal Server Error
+date: Tue, 22 Dec 2026 09:59:08 GMT
+llm_provider-server: BaseHTTP/0.6 Python/3.12.14
+llm_provider-date: Tue, 22 Dec 2026 09:59:11 GMT
+llm_provider-content-type: application/json
+llm_provider-content-length: 120
+x-litellm-call-id: 4b205cd2-b45c-4eb5-807a-f988d65a51d1
+x-litellm-response-cost: 0
+x-litellm-key-spend: 0.0
+x-litellm-timeout: 10
+content-length: 1071
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_error. Received Model Group=sre-agent-model\nAvailable Model Group Fallbacks=['sre-agent-model-fallback1', 'sre-agent-model-fallback2']\nError doing the fallback: litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_errorNo fallback model group found for lookup_groups=sre-agent-model-fallback2. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback1', 'sre-agent-model-fallback2']}]. Received Model Group=sre-agent-model-fallback2\nAvailable Model Group Fallbacks=None\nError doing the fallback: litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_errorNo fallback model group found for lookup_groups=sre-agent-model-fallback2. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback1', 'sre-agent-model-fallback2']}] LiteLLM Retried: 2 times, LiteLLM Max Retries: 2 LiteLLM Retried: 2 times, LiteLLM Max Retries: 2","type":"internal_server_error","param":null,"code":"500"}}
+[curl] status=500 total=14.012682s
+### request 3 start=09:59:23Z
+HTTP/1.1 500 Internal Server Error
+date: Tue, 22 Dec 2026 09:59:22 GMT
+llm_provider-server: BaseHTTP/0.6 Python/3.12.14
+llm_provider-date: Tue, 22 Dec 2026 09:59:23 GMT
+llm_provider-content-type: application/json
+llm_provider-content-length: 120
+x-litellm-call-id: f6513496-412d-4697-9515-21cc60633a19
+x-litellm-response-cost: 0
+x-litellm-key-spend: 0.0
+x-litellm-timeout: 10
+content-length: 1071
+content-type: application/json
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+
+{"error":{"message":"litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_error. Received Model Group=sre-agent-model\nAvailable Model Group Fallbacks=['sre-agent-model-fallback1', 'sre-agent-model-fallback2']\nError doing the fallback: litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_errorNo fallback model group found for lookup_groups=sre-agent-model-fallback2. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback1', 'sre-agent-model-fallback2']}]. Received Model Group=sre-agent-model-fallback2\nAvailable Model Group Fallbacks=None\nError doing the fallback: litellm.InternalServerError: InternalServerError: OpenAIException - injected fault: server_errorNo fallback model group found for lookup_groups=sre-agent-model-fallback2. Fallbacks=[{'sre-agent-model': ['sre-agent-model-fallback1', 'sre-agent-model-fallback2']}] LiteLLM Retried: 2 times, LiteLLM Max Retries: 2 LiteLLM Retried: 2 times, LiteLLM Max Retries: 2","type":"internal_server_error","param":null,"code":"500"}}
+[curl] status=500 total=10.393653s
