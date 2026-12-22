@@ -19,7 +19,7 @@ Phase 1〜5 はすべて完了済み。**現在地と残タスクは [docs/TODO.
 | --- | --- |
 | 現在地・残タスク | [docs/TODO.md](docs/TODO.md) |
 | 層の責務と層間インターフェース | [docs/architecture.md](docs/architecture.md) |
-| なぜこの構成なのか（D-001〜D-031） | [docs/decisions.md](docs/decisions.md) |
+| なぜこの構成なのか（D-001〜D-033） | [docs/decisions.md](docs/decisions.md) |
 | **過去に踏んだ失敗と検証の規律** | [docs/lessons.md](docs/lessons.md) |
 | コマンド全集（障害注入・kind・Slack） | [docs/commands.md](docs/commands.md) |
 | 各層の検証シナリオと判定基準 | `docs/phases/phaseN-*/design.md` |
@@ -119,6 +119,7 @@ pytest                            # 第2層の単体検証 + 層の境界の強�
 - **`~/.kube/config` へフォールバックしない。** 専用の `K8S_KUBECONFIG` が未設定なら実行しない
 - 実行結果は応答の有無で 3 分類: 2xx → `executed` / 4xx → `execution_failed` /
   **5xx・タイムアウト・接続断 → `unknown`**。**`unknown` に再試行ボタンを出さない**（[D-028](docs/decisions.md)）
+- **Kubernetes クライアントの自動再送を有効にしない**（`retries = False`。[D-033](docs/decisions.md)）
 - 実行は Kubernetes API クライアント、**裏取りは `kubectl`**（[D-030](docs/decisions.md)）
 - 実行層にもポリシーの語彙を書かない（`agents/k8s.py` / `execution.py` / `executor.py`。pytest で強制）
 - 送出の失敗（`notify_failed` / 終了コード 5）・実行の失敗（`execution_failed`）・

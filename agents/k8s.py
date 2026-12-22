@@ -73,10 +73,18 @@ def load_api_client(kubeconfig: str | None = None, context: str | None = None) -
         raise CredentialsNotConfigured(
             "K8S_KUBECONFIG が未設定です（~/.kube/config へはフォールバックしません）"
         )
+    configuration = k8s_client.Configuration()
     k8s_config.load_kube_config(
-        config_file=path, context=context or os.environ.get("K8S_CONTEXT") or None
+        config_file=path,
+        context=context or os.environ.get("K8S_CONTEXT") or None,
+        client_configuration=configuration,
     )
-    return Apis(core=k8s_client.CoreV1Api(), apps=k8s_client.AppsV1Api())
+    # urllib3 の既定は、応答が無いとき冪等とみなすメソッド（DELETE を含む）を 3 回まで再送する。
+    # 1 回目が実行されていると再送が 404 を受け取り、実行済みのものを
+    # 「実行されていない」と分類してしまうため、再送を止める（D-033）。
+    configuration.retries = False
+    api_client = k8s_client.ApiClient(configuration)
+    return Apis(core=k8s_client.CoreV1Api(api_client), apps=k8s_client.AppsV1Api(api_client))
 
 
 def timeout_from_env() -> float:
